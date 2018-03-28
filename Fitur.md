@@ -40,4 +40,5 @@ Bisa jadi portofoilio yang bagus di masa depan.
 Tulisan2 yang berkaitan tentang teknologi informasi
 
 5. Tugas Akhir Tracker
+
 aplikasi untuk mencatat history dan perkembangan tugas akhir,feedback2 dari pembimbing, mentor, dll. Supaya lebih termotivasi cepat selesai dan termonitor dengan baik, bisa jadi portofoilio yang bagus di masa depan.
