@@ -12,15 +12,16 @@ Project yang sudah diselesaikan oleh anak SITI, bisa berupa skripsi, tesis, tuga
 Bisa jadi portofoilio yang bagus di masa depan.
 
 * Format Project Showcase
-  1. Deskripsi App
-  2. Screenshot
-  3. Fitur
-  4. Package yang digunakan
-  5. Link demo (jika ada)
-  6. Stack (cth: framework, database, library yang digunakan)
-  7. Bahasa Pemrograman
-  8. Link Repository (cth: github)
-  9. Collaborator (siapa yang terlibat dalam project)
+  1. Judul Project
+  2. Deskripsi App
+  3. Screenshot
+  4. Fitur
+  5. Package yang digunakan
+  6. Link demo (jika ada)
+  7. Stack (cth: framework, database, library yang digunakan)
+  8. Bahasa Pemrograman
+  9. Link Repository (cth: github)
+  10. Collaborator (siapa yang terlibat dalam project)
 
 
 3. blog app
