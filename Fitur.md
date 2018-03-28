@@ -1,12 +1,3 @@
-Project websiti 
-|---websiti
-|---staticpage
-|---**static**
-|---**media**
-
-**static** dan **media** untuk file static dan media.
-
-
 1. staticpage app
 
 Rangkuman, why belajar, beberapa showcase dan viewmore.
