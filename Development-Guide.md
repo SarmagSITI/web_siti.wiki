@@ -5,6 +5,6 @@
 ## Aturan Commit 
 * Mendapatkan tugas untuk mengerjakan suatu issue
 * Issue yang dikerjakan dapat berupa edit fitur/modul dalam suatu file project, menyelesaikan bug, dll.
-* Jika issue yang dikerjakan telah selesai, maka pada saat push dan commit harus disertakan dengan dengan format:
+* Jika issue yang dikerjakan telah selesai, maka pada saat push dan commit harus disertakan dengan pesan commit dengan format:
   #(nomor issue) (pesan commit perubahan apa yang dikerjakan)
 * Aturan commit ini memudahkan dalam melakukan tracking terhadap issue yang akan dikerjakan, yang telah diselesaikan, serta dengan orang yang mengerjakan issue tersebut.
