@@ -1,0 +1,1 @@
+Development guide merupakan panduan cara kerja, aturan aturan, konvensi, requirement2 dll
