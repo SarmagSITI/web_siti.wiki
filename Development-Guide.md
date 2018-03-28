@@ -9,7 +9,7 @@
   #(nomor issue) (pesan commit perubahan apa yang dikerjakan)
 * Aturan commit ini memudahkan dalam melakukan tracking terhadap issue yang akan dikerjakan, yang telah diselesaikan, serta dengan orang yang mengerjakan issue tersebut.
 
-Langkah Instalasi Project di Komputer
+# Langkah Instalasi Project di Komputer
 pre requirements:
 * python3
 * database: mysql
