@@ -1,6 +1,9 @@
-1. Home
+1. staticpage app
 
 Rangkuman, why belajar, beberapa showcase dan viewmore.
+
+Isi staticpage 
+
 
 2. About SITI
 
