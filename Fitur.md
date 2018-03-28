@@ -35,7 +35,7 @@ Bisa jadi portofoilio yang bagus di masa depan.
   9. Collaborator (siapa yang terlibat dalam project)
 
 
-4. Blog
+4. blog app
 
 Tulisan2 yang berkaitan tentang teknologi informasi
 
