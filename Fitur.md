@@ -1,4 +1,4 @@
-1. staticpage app
+1. Static Page App
 
 isinya:
 
