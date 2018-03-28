@@ -1,15 +1,10 @@
 1. staticpage app
 
-Rangkuman, why belajar, beberapa showcase dan viewmore.
+isinya:
+Halaman Home: Rangkuman, why belajar, beberapa showcase dan viewmore.
+About: SITI Tentang SITI, Visi Misi, Tujuan
 
-Isi staticpage 
-
-
-2. About SITI
-
-Tentang SITI, Visi Misi, Tujuan
-
-3. Project Show Case
+2. Project Show Case
 
 Project yang sudah diselesaikan oleh anak SITI, bisa berupa skripsi, tesis, tugas, project, lomba, dll
 Bisa jadi portofoilio yang bagus di masa depan.
@@ -26,10 +21,10 @@ Bisa jadi portofoilio yang bagus di masa depan.
   9. Collaborator (siapa yang terlibat dalam project)
 
 
-4. blog app
+3. blog app
 
 Tulisan2 yang berkaitan tentang teknologi informasi
 
-5. Tugas Akhir Tracker
+4. Tugas Akhir Tracker
 
 aplikasi untuk mencatat history dan perkembangan tugas akhir,feedback2 dari pembimbing, mentor, dll. Supaya lebih termotivasi cepat selesai dan termonitor dengan baik, bisa jadi portofoilio yang bagus di masa depan.
