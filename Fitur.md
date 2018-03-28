@@ -1,7 +1,9 @@
 1. staticpage app
 
 isinya:
+
 Halaman Home: Rangkuman, why belajar, beberapa showcase dan viewmore.
+
 About: SITI Tentang SITI, Visi Misi, Tujuan
 
 2. Project Show Case
