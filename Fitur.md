@@ -23,6 +23,18 @@ Tentang SITI, Visi Misi, Tujuan
 Project yang sudah diselesaikan oleh anak SITI, bisa berupa skripsi, tesis, tugas, project, lomba, dll
 Bisa jadi portofoilio yang bagus di masa depan.
 
+* Format Project Showcase
+  1. Deskripsi App
+  2. Screenshot
+  3. Fitur
+  4. Package yang digunakan
+  5. Link demo (jika ada)
+  6. Stack (cth: framework, database, library yang digunakan)
+  7. Bahasa Pemrograman
+  8. Link Repository (cth: github)
+  9. Collaborator (siapa yang terlibat dalam project)
+
+
 4. Blog
 
 Tulisan2 yang berkaitan tentang teknologi informasi
