@@ -33,5 +33,9 @@
 
 ## Rutinitas untuk mengupdate branch terbaru dari dev
 Catatan: Lakukan jika diperlukan untuk mengupdate dari branch terbaru di dev
-* 
-
+* Ketikkan perintah `git status` dan pastikan ada tulisan "Nothing to commit,.... "
+* Pindah ke branch dev dengan perintah `git checkout dev`
+* Pull perubahan terbaru branch dev `git pull origin dev`
+* Pindah ke branch yang ingin diupdate perubahan terbaru dari dev `git checkout (nomor branch)`
+* Merge perubahan dari dev dengan perintah `git merge dev`
+* Apabila ada conflict, tanyakan ke dev lain yang paham untuk meresolve conflictnya.
