@@ -19,3 +19,19 @@
   #(nomor issue) (pesan commit perubahan apa yang dikerjakan)
 * Aturan commit ini memudahkan dalam melakukan tracking terhadap issue yang akan dikerjakan, yang telah diselesaikan, serta dengan orang yang mengerjakan issue tersebut.
 
+## Issue yang sudah bisa diperiksa
+
+* Setelah melakukan commit, issue yang sudah bisa diperiksa, lalu ketikkan perintah `git status` dan pastikan ada tulisan "Nothing to commit,.... "
+* Lakukan push commit pekerjaan tersebut sesuai dengan branch issue yang dikerjakan. Perintahnya yaitu `git push origin (nomor branch / issue)`
+* Lakukan pull request untuk dilakukan pemeriksaan terhadap issue yang sudah dikerjakan, langkahnya adalah sebagai berikut:
+1. kunjungi webs : [Pull Request](https://github.com/SarmagSITI/web_siti/pulls)
+2. Klik button "New pull request"
+3. Ganti branch "compare" ke nomor branch yang mau diperiksa
+4. Klik button "Create pull request"
+5. Ganti judul dengan #(nomor issue) (rangkuman pesan perubahan), jika pesan terlalu panjang dan catatan khusus dapat ditambahkan di kolom comment, setelah itu dapat klik "Create pull request"
+6. Beritahu reviewer untuk melihat pekerjaanmu untuk digabungkan. CATATAN: JANGAN KLIK BUTTON Merge pull request (itu tugas reviewer)
+
+## Rutinitas untuk mengupdate branch terbaru dari dev
+Catatan: Lakukan jika diperlukan untuk mengupdate dari branch terbaru di dev
+* 
+
