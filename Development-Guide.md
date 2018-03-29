@@ -29,7 +29,9 @@
 3. Ganti branch "compare" ke nomor branch yang mau diperiksa
 4. Klik button "Create pull request"
 5. Ganti judul dengan #(nomor issue) (rangkuman pesan perubahan), jika pesan terlalu panjang dan catatan khusus dapat ditambahkan di kolom comment, setelah itu dapat klik "Create pull request"
-6. Beritahu reviewer untuk melihat pekerjaanmu untuk digabungkan. CATATAN: JANGAN KLIK BUTTON Merge pull request (itu tugas reviewer)
+6. Beritahu reviewer untuk melihat pekerjaanmu untuk digabungkan. 
+
+CATATAN: JANGAN KLIK BUTTON Merge pull request (itu tugas reviewer)
 
 ## Rutinitas untuk mengupdate branch terbaru dari dev
 Catatan: Lakukan jika diperlukan untuk mengupdate dari branch terbaru di dev
