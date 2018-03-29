@@ -2,6 +2,15 @@
 
 * [Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
 
+## Cara Membuat Branch
+
+* Ketikkan perintah `git status` pada folder project, pastikan ada tulisan "Nothing to commit,.... ". Kalau tidak ada tulisan tersebut maka lakukan commit terlebih dahulu.
+* Pindah ke branch dev yang menjadi branch yang selalu terupdate dengan seluruh versi yang telah digabung, perintahnya `git checkout dev`
+* Update versi tebaru dengan perintah `git pull origin dev`
+* Buat Branch sesuai dengan nomor issue yang dikerjakan
+* Sintaks dalam pembuatan branch yang sesuai dengan issue ada dengan perintah `git checkout -b (nomor issue)` 
+
+
 ## Aturan Commit 
 * Mendapatkan tugas untuk mengerjakan suatu issue
 * Issue yang dikerjakan dapat berupa edit fitur/modul dalam suatu file project, menyelesaikan bug, dll.
