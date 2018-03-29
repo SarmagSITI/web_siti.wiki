@@ -29,6 +29,7 @@ Bisa jadi portofoilio yang bagus di masa depan.
 Tulisan2 yang berkaitan tentang teknologi informasi
 
 4. Learning Platform App
+
 Pelajaran2 yang dibuat oleh anak siti yang memiliki pengetahuan dan mau sharing. Dikategotikan sesuai bahasa pemrograman. Pelajaran bisa dibuat series sesuai kategori bahasa pemrograman tertentu.
 
 5. Tugas Akhir Tracker
