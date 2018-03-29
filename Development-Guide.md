@@ -8,7 +8,8 @@
 * Pindah ke branch dev yang menjadi branch yang selalu terupdate dengan seluruh versi yang telah digabung, perintahnya `git checkout dev`
 * Update versi tebaru dengan perintah `git pull origin dev`
 * Buat Branch sesuai dengan nomor issue yang dikerjakan
-* Sintaks dalam pembuatan branch yang sesuai dengan issue ada dengan perintah `git checkout -b (nomor issue)` 
+* Sintaks dalam pembuatan branch yang sesuai dengan issue ada dengan perintah `git checkout -b (nomor issue)`
+* Kerjakan issue sesuai pada branch tersebut 
 
 
 ## Aturan Commit 
