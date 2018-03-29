@@ -24,10 +24,13 @@ Bisa jadi portofoilio yang bagus di masa depan.
   10. Collaborator (siapa yang terlibat dalam project)
 
 
-3. blog app
+3. Blog app
 
 Tulisan2 yang berkaitan tentang teknologi informasi
 
-4. Tugas Akhir Tracker
+4. Learning Platform App
+Pelajaran2 yang dibuat oleh anak siti yang memiliki pengetahuan dan mau sharing. Dikategotikan sesuai bahasa pemrograman. Pelajaran bisa dibuat series sesuai kategori bahasa pemrograman tertentu.
+
+5. Tugas Akhir Tracker
 
 aplikasi untuk mencatat history dan perkembangan tugas akhir,feedback2 dari pembimbing, mentor, dll. Supaya lebih termotivasi cepat selesai dan termonitor dengan baik, bisa jadi portofoilio yang bagus di masa depan.
