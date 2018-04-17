@@ -2,7 +2,7 @@
 
 Isinya:
 
-Halaman Home: Rangkuman, why belajar, beberapa showcase dan viewmore.
+Halaman Home: Rangkuman, why SITI, beberapa showcase dan viewmore.
 
 About: SITI Tentang SITI, Visi Misi, Tujuan
 
