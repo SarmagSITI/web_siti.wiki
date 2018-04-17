@@ -30,8 +30,8 @@ Tulisan2 yang berkaitan tentang teknologi informasi
 
 4. Learning Platform App
 
-Pelajaran2 yang dibuat oleh anak siti yang memiliki pengetahuan dan mau sharing. Dikategotikan sesuai bahasa pemrograman. Pelajaran bisa dibuat series sesuai kategori bahasa pemrograman tertentu.
+Pelajaran-pelajaran yang dibuat oleh anak siti yang memiliki pengetahuan dan mau sharing. Dikategotikan sesuai bahasa pemrograman. Pelajaran bisa dibuat series sesuai kategori bahasa pemrograman tertentu.
 
 5. Tugas Akhir Tracker
 
-aplikasi untuk mencatat history dan perkembangan tugas akhir,feedback2 dari pembimbing, mentor, dll. Supaya lebih termotivasi cepat selesai dan termonitor dengan baik, bisa jadi portofoilio yang bagus di masa depan.
+aplikasi untuk mencatat history dan perkembangan tugas akhir,feedback-feedback dari pembimbing, mentor, dll. Supaya lebih termotivasi cepat selesai dan termonitor dengan baik, bisa jadi portofoilio yang bagus di masa depan.
